@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #101725;
+    color: #eef4ff;
+    font-family: system-ui, sans-serif;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+    width: min(100%, 480px);
+}
+
+h1 {
+    margin: 0 0 12px;
+}
+
+#message {
+    min-height: 48px;
+    color: #b8c8dc;
+}
+
+#board {
+    display: grid;
+    gap: 4px;
+    padding: 8px;
+    background: #0a101a;
+    border: 1px solid #33445e;
+    border-radius: 12px;
+}
+
+.cell {
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    background: #243248;
+    border-radius: 5px;
+    font-size: clamp(16px, 5vw, 29px);
+}
+
+.laser {
+    background: #70263c;
+    color: #ff8296;
+}
+
+.exit {
+    background: #205b49;
+}
+
+.player {
+    background: #365b96;
+}
+
+.key {
+    background: #645124;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #dce8ff;
+    color: #142037;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hint {
+    color: #93a6bf;
+    font-size: 14px;
+}
